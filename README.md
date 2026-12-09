@@ -43,7 +43,7 @@ CustomerChurnPredictor/
 - **Data & EDA**: Python, Pandas, NumPy, Matplotlib, Seaborn
 - **Preprocessing & Balancing**: Scikit-learn (`StandardScaler`, `train_test_split`), Imbalanced-learn (`SMOTEENN`)
 - **Modeling & Tuning**: Scikit-learn, XGBoost, Optuna, SHAP
-- **App & Deployment**: Streamlit, Joblib, AWS EC2
+- **App**: Streamlit, Joblib
 
 ---
 
